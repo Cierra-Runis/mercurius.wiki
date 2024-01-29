@@ -6,7 +6,8 @@ Welcome to `Mercurius` software and services from `Cierra_Runis`.
 
 ## Icon
 
-- `Mercurius` use `Material Icons` as the main icon. [License](https://github.com/qwd/Icons/blob/main/LICENSE)
+- `Mercurius` use `Material Icons` as the main icon. [License](https://github.com/google/material-design-icons/blob/master/LICENSE)
+- `Mercurius` use `QWeather Icons` as the weather icon. [License](https://github.com/qwd/Icons/blob/main/LICENSE)
 - `Mercurius` use `unicons` as secondary icons. [License](https://github.com/pedrolemoz/unicons-flutter/blob/master/LICENSE)
 
 ## Weather Service
