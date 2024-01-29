@@ -1,1 +1,2 @@
-Welcome to the mercurius wiki!
+- [Privacy Policy](https://github.com/Cierra-Runis/mercurius/wiki/Privacy-Policy)
+- [Third Party License](https://github.com/Cierra-Runis/mercurius/wiki/Third-Party-License)
