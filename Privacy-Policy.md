@@ -1,5 +1,3 @@
-# Privacy Statement
-
 Welcome to `Mercurius` software and services from `Cierra_Runis`.
 
 In order to better protect your personal information, please read this policy carefully.
