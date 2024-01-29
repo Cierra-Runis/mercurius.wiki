@@ -11,7 +11,7 @@ If you have any objections or questions about this policy, you can communicate w
 3. `Cierra_Runis` will update this policy from time to time in accordance with relevant laws and regulations. After this policy is updated and changed, please confirm the new content of this policy.
 4. Please agree and understand that only after you confirm the changed policy, `Cierra_Runis` will collect, use, store, and process your personal information in accordance with the updated policy; you have the right to refuse to update the changed policy . But please be aware that once you refuse to agree to the changed policy, you will not be able to continue to use `Mercurius` related services and functions in full.
 
-## About `Cierra_Runis`
+## About Cierra_Runis
 
 `Mercurius` is provided by `Cierra_Runis` personally. The basic information of `Cierra_Runis` is as follows: Personal website is [https://github.com/Cierra-Runis](https://github.com/Cierra-Runis).
 
